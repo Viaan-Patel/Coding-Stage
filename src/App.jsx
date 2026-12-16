@@ -15,7 +15,7 @@ function App() {
     <>
      <Router>
        <Navbar/>
-       <div className='container my-3'>
+       <div className=''>
         <Routes>
           <Route path='/' element={<Home/>}/>
           <Route path='/team' element={<Team/>}/>
